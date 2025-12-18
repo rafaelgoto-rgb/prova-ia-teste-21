@@ -124,4 +124,3 @@ streamlit run app.py
 
 ---
 
-No mais, desenvolva com qualidade e divirta-se 🚀
